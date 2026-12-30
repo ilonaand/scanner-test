@@ -1,0 +1,25 @@
+id: b60c5369-d6ab-4dc7-9423-db77ba0c7fae
+capturedAt: 2026-12-30T09:04:07.301Z
+sources:
+  - id: 2448b7b4-9a62-4c6f-b15c-2559aa787136
+    path: doc/spec/specification.md
+    kind: md
+    renditionVersion: 1
+    status: readable
+    length: 4395
+    revision: 9883b91d52a37c1883579dfe4d8a6e4f83d8051a03d931524af45285acd67308
+    textRevision: 9883b91d52a37c1883579dfe4d8a6e4f83d8051a03d931524af45285acd67308
+  - id: 46f29e94-51fd-415e-a550-7ea740c20cf8
+    path: doc/spec/Skaner-shtrikhkodov-dbs-3208-polnoe-rukovodstvo-en.pdf
+    kind: pdf
+    renditionVersion: 2
+    status: extracted
+    length: 30354
+    revision: 6d47c27755bad01c7b825084e2edabb50ee9c55326cb3289a24c3a2b1945d125
+    document:
+      pages: 100
+      images: 0
+      layoutLimited: true
+      warnings: 0
+    textRevision: ecbca7418610002176da772dc65c063c4501e1098e9337ec8686f9828577a229
+digest: a457367d14a71ff3b2391354cea9e75be5c6869fe8cd90adfab4aa8f932a4ac9

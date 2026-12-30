@@ -1,7 +1,174 @@
 * { box-sizing: border-box; }
-html, body { margin: 0; min-height: 100%; max-width: 100%; }
-body { font-family: system-ui, sans-serif; }
-main { width: min(100%, 80rem); margin-inline: auto; padding: clamp(.75rem, 2vw, 2rem); }
-img, video, canvas, svg { max-width: 100%; }
-button, input, select, textarea { font: inherit; max-width: 100%; }
-button { min-height: 2.75rem; }
+
+:root {
+  color: #152742;
+  background: #f0f4fa;
+  font-family: system-ui, sans-serif;
+  font-synthesis: none;
+}
+
+body { margin: 0; }
+
+.scanner {
+  width: min(100%, 64rem);
+  margin-inline: auto;
+  padding: clamp(1rem, 4vw, 3.5rem);
+}
+
+.scanner-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75rem;
+  border-bottom: 1px solid #cfd9e7;
+  padding-bottom: 1rem;
+}
+
+.scanner-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: .7rem;
+  font-size: .95rem;
+  font-weight: 700;
+}
+
+.barcode-mark {
+  width: 1.85rem;
+  height: 1.85rem;
+  border: .32rem solid #1c3b69;
+  border-radius: .4rem;
+  background: repeating-linear-gradient(to right, #fff 0 1px, #1c3b69 1px 3px, #fff 3px 5px, #1c3b69 5px 6px);
+}
+
+.scanner-model {
+  border: 1px solid #cfd9e7;
+  border-radius: .4rem;
+  padding: .28rem .55rem;
+  color: #405877;
+  background: #fff;
+  font: 600 .8rem ui-monospace, Consolas, monospace;
+}
+
+h1 {
+  margin: clamp(1.2rem, 4vw, 2.5rem) 0 .85rem;
+  font-size: clamp(1.9rem, 4.6vw, 3.2rem);
+  line-height: 1.1;
+  letter-spacing: -.035em;
+}
+
+.display {
+  display: grid;
+  grid-template-rows: auto 1fr;
+  min-height: clamp(10rem, 31vh, 17rem);
+  gap: .75rem;
+  padding: clamp(1rem, 3vw, 2rem);
+  border: 1px solid #24466d;
+  border-radius: 1rem;
+  background: #112843;
+  color: #fff;
+}
+
+.display-label {
+  margin: 0;
+  color: #afc7e5;
+  font-size: .78rem;
+  font-weight: 700;
+  letter-spacing: .085em;
+  text-transform: uppercase;
+}
+
+.display output {
+  display: block;
+  align-self: center;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+  text-align: center;
+}
+
+.code {
+  font: 600 clamp(1.55rem, 5.6vw, 3.85rem)/1.12 ui-monospace, Consolas, monospace;
+}
+
+.placeholder {
+  color: #d8e7fa;
+  font-size: clamp(1.15rem, 3vw, 1.75rem);
+}
+
+.connection-panel {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: .85rem 1.2rem;
+  margin-top: .9rem;
+  padding: .95rem;
+  border: 1px solid #cfd9e7;
+  border-radius: .85rem;
+  background: #fff;
+}
+
+.connection-state {
+  display: flex;
+  align-items: baseline;
+  gap: .65rem;
+  min-width: 0;
+  flex: 1 1 17rem;
+  font-size: .95rem;
+  font-weight: 600;
+}
+
+.connection-state p { margin: 0; overflow-wrap: anywhere; }
+
+.status-dot {
+  width: .6rem;
+  height: .6rem;
+  flex: none;
+  border-radius: 50%;
+  background: #697d97;
+}
+
+[data-state='connected'] .status-dot { background: #147952; }
+[data-state='connect-failed'] .status-dot,
+[data-state='close-failed'] .status-dot,
+[data-state='lost'] .status-dot { background: #b54332; }
+
+.actions {
+  display: flex;
+  flex: 0 1 auto;
+  flex-wrap: wrap;
+  gap: .5rem;
+  max-width: 100%;
+}
+
+button {
+  min-height: 2.75rem;
+  padding: .5rem .85rem;
+  border: 1px solid #b9c8da;
+  border-radius: .5rem;
+  background: #fff;
+  color: #173c6a;
+  font: 650 .95rem system-ui, sans-serif;
+  cursor: pointer;
+}
+
+button.primary { background: #194c8a; color: #fff; border-color: #194c8a; }
+button:not(:disabled):hover { background: #e8f0fc; }
+button.primary:not(:disabled):hover { background: #123b6e; }
+button:disabled { background: #eef2f7; color: #53677f; border-color: #d7dfe9; cursor: default; }
+button:focus-visible, a:focus-visible { outline: 3px solid #376eb3; outline-offset: 3px; }
+
+.settings-link {
+  display: inline-block;
+  margin-top: .9rem;
+  padding-block: .3rem;
+  color: #194c8a;
+  font-size: .875rem;
+  text-underline-offset: 3px;
+}
+
+@media (max-width: 36rem) {
+  .actions { flex: 1 1 100%; }
+  .actions button { flex: 1 0 auto; }
+}

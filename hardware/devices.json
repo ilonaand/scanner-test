@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "devices": [
+    {
+      "id": "scanner",
+      "label": "Сканер DBS-3208",
+      "connection": "serial",
+      "source": {
+        "path": "doc/spec/Skaner-shtrikhkodov-dbs-3208-polnoe-rukovodstvo-en.pdf",
+        "quote": "configure for virtual serial output",
+        "sha256": "6d47c27755bad01c7b825084e2edabb50ee9c55326cb3289a24c3a2b1945d125"
+      },
+      "settings": {
+        "baudRate": "9600",
+        "dataBits": "8",
+        "parity": "none",
+        "stopBits": "1"
+      },
+      "commands": [
+        {
+          "id": "open",
+          "label": "Открыть порт",
+          "wire": { "operation": "open" },
+          "reply": { "outcome": "reply" },
+          "timeoutMs": 5000
+        }
+      ],
+      "events": [
+        { "id": "barcode", "label": "Штрихкод", "initial": "" }
+      ]
+    }
+  ]
+}

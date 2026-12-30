@@ -30,3 +30,4 @@ tools:
   next: 16.5.3
   typescript: npm:@typescript/typescript6@6.0.2
   typescriptNative: npm:typescript@7.1.2
+hardware: hardware/devices.json

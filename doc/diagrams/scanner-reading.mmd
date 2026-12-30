@@ -1,0 +1,20 @@
+sequenceDiagram
+    participant Screen as Экран «Сканер»
+    participant Control as Управление подключением
+    participant Transport as Последовательный порт или эмулятор
+    participant Decoder as Сборка штрихкода
+
+    Screen->>Control: Открыть ввод при запуске
+    Control->>Transport: Подключить в выбранном режиме
+    Transport-->>Control: Порт открыт или получен ответ эмулятора
+    Control-->>Screen: Состояние, режим и параметры
+    alt Последовательный порт
+        Transport->>Decoder: Байты, возможно несколькими порциями
+        Decoder-->>Screen: Завершённый код без CR или CR+LF через события оборудования
+    else Эмулятор
+        Transport-->>Screen: Текст кода через события оборудования
+    end
+    Screen->>Screen: Показать только последний актуальный код
+    Screen->>Control: Отключить
+    Control->>Transport: Закрыть ввод
+    Control-->>Screen: Порт свободен

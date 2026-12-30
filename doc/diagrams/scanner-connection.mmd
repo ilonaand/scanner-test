@@ -1,0 +1,21 @@
+stateDiagram-v2
+    state "Подключение" as Connecting
+    state "Подключено" as Connected
+    state "Освобождение порта" as Closing
+    state "Порт свободен" as Disconnected
+    state "Ошибка открытия" as OpenError
+    state "Ошибка отключения" as CloseError
+    state "Связь потеряна" as Lost
+
+    [*] --> Connecting: Открытие экрана
+    Connecting --> Connected: Порт открыт или эмулятор ответил
+    Connecting --> OpenError: Порт не открылся
+    Connected --> Connected: Завершённый штрихкод заменяет предыдущий
+    Connected --> Closing: Отключить
+    Connected --> Lost: Соединение прервано
+    Closing --> Disconnected: Соединение закрыто
+    Closing --> CloseError: Закрытие не подтверждено
+    CloseError --> Closing: Повторить отключение
+    Disconnected --> Connecting: Подключить
+    OpenError --> Connecting: Подключить
+    Lost --> Connecting: Подключить

@@ -1,0 +1,18 @@
+id: 37c4512b-9074-4525-af0a-a98713ef473f
+capturedAt: 2026-12-30T09:04:07.712Z
+sources:
+  - id: 787e075f-fe07-4660-825a-7be7c24effb9
+    path: conversation/7292eb0f-d30a-4a2d-b40b-ac71b5ecb1bf/feef2f5e-b9e0-4884-9917-9f0c1ddf1586
+    kind: message
+    revision: 8c70003c0a98b77fc0fb0af49a3626704df31e33253421184a870aa857817698
+    textRevision: 8c70003c0a98b77fc0fb0af49a3626704df31e33253421184a870aa857817698
+    renditionVersion: 1
+    status: readable
+    length: 109
+    origin:
+      kind: message
+      conversationId: 7292eb0f-d30a-4a2d-b40b-ac71b5ecb1bf
+      messageId: feef2f5e-b9e0-4884-9917-9f0c1ddf1586
+      role: user
+      contentDigest: 8c70003c0a98b77fc0fb0af49a3626704df31e33253421184a870aa857817698
+digest: 22b88a48b2361d0b2e0690ec3aa3fb106b8f3b4ba066acf0123b897c2d360c15

@@ -1,0 +1,11 @@
+input:
+  kind: visual
+  snapshotId: e688c9df-2d39-421a-96a5-7bd7a16d48c9
+  sourceId: 5249bb67-2249-4aa1-900c-bacdad2863ce
+  binaryRevision: 6d47c27755bad01c7b825084e2edabb50ee9c55326cb3289a24c3a2b1945d125
+  renditionId: 0edbb801cf38d2797587e2fe99b033edcec80b04ee55eb8e3f545df9b900cb2b
+  page: 43
+transformation: pdf-page-fit-1280;embedded-image-decoding-limit-20MP
+pages: 100
+images: 0
+omittedFrames: 0

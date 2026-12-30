@@ -1,0 +1,53 @@
+id: c53a9fac-86c5-42df-9b19-c10aa2778e38
+digest: d0a1f56b4f91fc1a926dd1658f48acda70e3509d62393a70932f8d7ee954f915
+capturedAt: 2026-12-30T09:05:11.484Z
+sources:
+  - id: 49dcb992-0d17-49a1-93cf-77df0d3fafa1
+    path: doc/spec/Skaner-shtrikhkodov-dbs-3208-polnoe-rukovodstvo-en.pdf
+    kind: pdf
+    renditionVersion: 2
+    status: extracted
+    length: 30354
+    revision: 6d47c27755bad01c7b825084e2edabb50ee9c55326cb3289a24c3a2b1945d125
+    document:
+      pages: 100
+      images: 0
+      layoutLimited: true
+      warnings: 0
+    textRevision: ecbca7418610002176da772dc65c063c4501e1098e9337ec8686f9828577a229
+  - id: 9e9deeb4-3f4e-44da-8bc2-43280f32d9cb
+    path: doc/spec/specification.md
+    kind: md
+    renditionVersion: 1
+    status: readable
+    length: 4395
+    revision: 9883b91d52a37c1883579dfe4d8a6e4f83d8051a03d931524af45285acd67308
+    textRevision: 9883b91d52a37c1883579dfe4d8a6e4f83d8051a03d931524af45285acd67308
+  - id: 0b4e31cc-98ec-45e3-9ae7-98c88d62948d
+    path: conversation/7292eb0f-d30a-4a2d-b40b-ac71b5ecb1bf/feef2f5e-b9e0-4884-9917-9f0c1ddf1586
+    kind: message
+    revision: 8c70003c0a98b77fc0fb0af49a3626704df31e33253421184a870aa857817698
+    textRevision: 8c70003c0a98b77fc0fb0af49a3626704df31e33253421184a870aa857817698
+    renditionVersion: 1
+    status: readable
+    length: 109
+    origin:
+      kind: message
+      conversationId: 7292eb0f-d30a-4a2d-b40b-ac71b5ecb1bf
+      messageId: feef2f5e-b9e0-4884-9917-9f0c1ddf1586
+      role: user
+      contentDigest: 8c70003c0a98b77fc0fb0af49a3626704df31e33253421184a870aa857817698
+  - id: 6d181ac5-eff2-41b1-b90e-16a6c32d02fc
+    path: conversation/7292eb0f-d30a-4a2d-b40b-ac71b5ecb1bf/c848b1b1-7dcd-4ab7-9688-5616f89f6054
+    kind: message
+    revision: 163830c4f754651f08e69aaf654a4ddb20cb1cec056bcb0454771b759f2f8191
+    textRevision: 163830c4f754651f08e69aaf654a4ddb20cb1cec056bcb0454771b759f2f8191
+    renditionVersion: 1
+    status: readable
+    length: 315
+    origin:
+      kind: message
+      conversationId: 7292eb0f-d30a-4a2d-b40b-ac71b5ecb1bf
+      messageId: c848b1b1-7dcd-4ab7-9688-5616f89f6054
+      role: assistant
+      contentDigest: 163830c4f754651f08e69aaf654a4ddb20cb1cec056bcb0454771b759f2f8191

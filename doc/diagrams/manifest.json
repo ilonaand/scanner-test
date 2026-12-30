@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "diagrams": [
+    {
+      "id": "scanner-connection",
+      "title": "Состояния подключения сканера",
+      "kind": "state",
+      "path": "doc/diagrams/scanner-connection.mmd",
+      "sourceIdentity": "f0829d7b78c761b76033b55b7bca74e93b7482e64b5f05d453a94ce47fa5baef",
+      "basis": "application",
+      "links": [
+        {
+          "element": "Connected",
+          "label": "Экран и состояние сканера",
+          "source": {
+            "snapshotId": "e688c9df-2d39-421a-96a5-7bd7a16d48c9",
+            "sourceId": "75a80845-eea6-4b03-a547-0e807cccc488",
+            "range": {
+              "start": 0,
+              "end": 4395
+            }
+          },
+          "artifact": {
+            "key": "scanner-screen",
+            "kind": "component",
+            "label": "Экран «Сканер»",
+            "path": "src/app/scanner.tsx",
+            "revision": "3ecbd354eb536a6ec8abab7a10b1f49dead5647b9d0f84f51d64c9e527a93a42",
+            "route": "/"
+          }
+        },
+        {
+          "element": "Closing",
+          "label": "Закрытие входа оборудования",
+          "artifact": {
+            "key": "scanner-connection-api",
+            "kind": "action",
+            "label": "Подключение и отключение",
+            "path": "src/app/api/scanner/route.ts",
+            "revision": "e93b6316fd1e66101c66d010d41a16e113d117cec74a372e4aef528db5668f94",
+            "route": "/api/scanner"
+          }
+        }
+      ]
+    },
+    {
+      "id": "scanner-reading",
+      "title": "Путь штрихкода до экрана",
+      "kind": "sequence",
+      "path": "doc/diagrams/scanner-reading.mmd",
+      "sourceIdentity": "f0829d7b78c761b76033b55b7bca74e93b7482e64b5f05d453a94ce47fa5baef",
+      "basis": "application",
+      "links": [
+        {
+          "element": "Decoder",
+          "label": "Потоковый разбор штрихкода",
+          "source": {
+            "snapshotId": "e688c9df-2d39-421a-96a5-7bd7a16d48c9",
+            "sourceId": "5249bb67-2249-4aa1-900c-bacdad2863ce",
+            "range": {
+              "start": 18609,
+              "end": 18797
+            }
+          },
+          "artifact": {
+            "key": "scanner-decoder",
+            "kind": "file",
+            "label": "Драйвер DBS-3208",
+            "path": "src/hardware/drivers.ts",
+            "revision": "101c89e2cb36180aa6abf1523226f0c39c3927a2dfd0ab90d5217c30296c0c2f"
+          }
+        },
+        {
+          "element": "Screen",
+          "label": "Вывод последнего считанного кода",
+          "artifact": {
+            "key": "scanner-screen",
+            "kind": "component",
+            "label": "Экран «Сканер»",
+            "path": "src/app/scanner.tsx",
+            "revision": "3ecbd354eb536a6ec8abab7a10b1f49dead5647b9d0f84f51d64c9e527a93a42",
+            "route": "/"
+          }
+        }
+      ]
+    }
+  ]
+}
