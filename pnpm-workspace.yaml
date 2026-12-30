@@ -1,0 +1,12 @@
+packages:
+  - .
+nodeLinker: hoisted
+minimumReleaseAge: 0
+pmOnFail: download
+allowBuilds:
+  esbuild: true
+overrides:
+  "@gdmn/db-er": file:vendor/gdmn-db-er-0.0.0.tgz
+  "@gdmn/model-system": file:vendor/gdmn-model-system-0.1.0.tgz
+  "@gdmn/model-reference": file:vendor/gdmn-model-reference-0.1.0.tgz
+  "@gdmn/data-model-tools": file:vendor/gdmn-data-model-tools-0.1.0.tgz

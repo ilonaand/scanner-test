@@ -1,0 +1,42 @@
+{
+  "name": "app-bfd7a00ef3a44dd1e6ec9ff00f9ee435",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@12.31.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "env:init": "node scripts/env-init.mjs",
+    "methods:prepare": "data-model-tools prepare-methods",
+    "dev": "pnpm methods:prepare && next dev --hostname 127.0.0.1",
+    "check": "pnpm methods:prepare && next typegen && tsc --noEmit",
+    "build": "pnpm methods:prepare && next build",
+    "start": "next start --hostname 127.0.0.1",
+    "test": "tsx --test tests/*.test.ts"
+  },
+  "dependencies": {
+    "@next/env": "16.5.3",
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "zod": "4.6.7",
+    "server-only": "0.0.1",
+    "yaml": "2.9.1",
+    "@tailwindcss/node": "4.3.5",
+    "@gdmn/db-er": "file:vendor/gdmn-db-er-0.0.0.tgz",
+    "@gdmn/model-system": "file:vendor/gdmn-model-system-0.1.0.tgz",
+    "@gdmn/model-reference": "file:vendor/gdmn-model-reference-0.1.0.tgz",
+    "@gdmn/data-model-tools": "file:vendor/gdmn-data-model-tools-0.1.0.tgz"
+  },
+  "devDependencies": {
+    "@typescript/native": "npm:typescript@7.1.2",
+    "typescript": "npm:@typescript/typescript6@6.0.2",
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "tsx": "4.23.18",
+    "playwright-core": "1.66.1"
+  }
+}
