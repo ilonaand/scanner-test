@@ -3,7 +3,7 @@
   "devices": [
     {
       "id": "scanner",
-      "label": "Сканер DBS-3208",
+      "label": "Сканер",
       "connection": "serial",
       "source": {
         "path": "doc/spec/Skaner-shtrikhkodov-dbs-3208-polnoe-rukovodstvo-en.pdf",

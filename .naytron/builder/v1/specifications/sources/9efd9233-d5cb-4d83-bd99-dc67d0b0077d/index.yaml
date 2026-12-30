@@ -1,0 +1,81 @@
+id: 9efd9233-d5cb-4d83-bd99-dc67d0b0077d
+digest: 61237ad6fc33b69c1f7e426794f1c450f665efd1853d1bc4e50eb3bd98c7d8a5
+capturedAt: 2026-12-30T10:19:26.779Z
+sources:
+  - id: 1586bc6d-3c8a-4d87-a715-d6552cb26194
+    path: doc/spec/Skaner-shtrikhkodov-dbs-3208-polnoe-rukovodstvo-en.pdf
+    kind: pdf
+    renditionVersion: 2
+    status: extracted
+    length: 30354
+    revision: 6d47c27755bad01c7b825084e2edabb50ee9c55326cb3289a24c3a2b1945d125
+    document:
+      pages: 100
+      images: 0
+      layoutLimited: true
+      warnings: 0
+    textRevision: ecbca7418610002176da772dc65c063c4501e1098e9337ec8686f9828577a229
+  - id: 7f56ea4b-d05c-43b5-976b-cd809b287a98
+    path: doc/spec/specification.md
+    kind: md
+    renditionVersion: 1
+    status: readable
+    length: 4395
+    revision: 9883b91d52a37c1883579dfe4d8a6e4f83d8051a03d931524af45285acd67308
+    textRevision: 9883b91d52a37c1883579dfe4d8a6e4f83d8051a03d931524af45285acd67308
+  - id: 7c1cc77e-0050-4d15-925d-66a83bf73d11
+    path: conversation/7292eb0f-d30a-4a2d-b40b-ac71b5ecb1bf/feef2f5e-b9e0-4884-9917-9f0c1ddf1586
+    kind: message
+    revision: 8c70003c0a98b77fc0fb0af49a3626704df31e33253421184a870aa857817698
+    textRevision: 8c70003c0a98b77fc0fb0af49a3626704df31e33253421184a870aa857817698
+    renditionVersion: 1
+    status: readable
+    length: 109
+    origin:
+      kind: message
+      conversationId: 7292eb0f-d30a-4a2d-b40b-ac71b5ecb1bf
+      messageId: feef2f5e-b9e0-4884-9917-9f0c1ddf1586
+      role: user
+      contentDigest: 8c70003c0a98b77fc0fb0af49a3626704df31e33253421184a870aa857817698
+  - id: 9846729e-d175-4ca6-92d1-ef68bd2c4949
+    path: conversation/7292eb0f-d30a-4a2d-b40b-ac71b5ecb1bf/c848b1b1-7dcd-4ab7-9688-5616f89f6054
+    kind: message
+    revision: 163830c4f754651f08e69aaf654a4ddb20cb1cec056bcb0454771b759f2f8191
+    textRevision: 163830c4f754651f08e69aaf654a4ddb20cb1cec056bcb0454771b759f2f8191
+    renditionVersion: 1
+    status: readable
+    length: 315
+    origin:
+      kind: message
+      conversationId: 7292eb0f-d30a-4a2d-b40b-ac71b5ecb1bf
+      messageId: c848b1b1-7dcd-4ab7-9688-5616f89f6054
+      role: assistant
+      contentDigest: 163830c4f754651f08e69aaf654a4ddb20cb1cec056bcb0454771b759f2f8191
+  - id: 5239eaec-29b9-40d6-be0d-28303176fed6
+    path: conversation/7292eb0f-d30a-4a2d-b40b-ac71b5ecb1bf/678ed7c6-9f8c-4b9b-8297-611bb4055c1d
+    kind: message
+    revision: cf533056e01591e017205cbaba0e70c1444ac24a3cf169a57774bf99824a06d4
+    textRevision: cf533056e01591e017205cbaba0e70c1444ac24a3cf169a57774bf99824a06d4
+    renditionVersion: 1
+    status: readable
+    length: 41
+    origin:
+      kind: message
+      conversationId: 7292eb0f-d30a-4a2d-b40b-ac71b5ecb1bf
+      messageId: 678ed7c6-9f8c-4b9b-8297-611bb4055c1d
+      role: user
+      contentDigest: cf533056e01591e017205cbaba0e70c1444ac24a3cf169a57774bf99824a06d4
+  - id: f31124e2-2b3b-455a-b697-3748da4102ff
+    path: conversation/7292eb0f-d30a-4a2d-b40b-ac71b5ecb1bf/f7085d4a-14d4-4858-814d-4ce3dc25a035
+    kind: message
+    revision: 620a39629831d4d70fda13b9f3e49fe080683cf1772437f67568bfd5410f6322
+    textRevision: 620a39629831d4d70fda13b9f3e49fe080683cf1772437f67568bfd5410f6322
+    renditionVersion: 1
+    status: readable
+    length: 170
+    origin:
+      kind: message
+      conversationId: 7292eb0f-d30a-4a2d-b40b-ac71b5ecb1bf
+      messageId: f7085d4a-14d4-4858-814d-4ce3dc25a035
+      role: user
+      contentDigest: 620a39629831d4d70fda13b9f3e49fe080683cf1772437f67568bfd5410f6322

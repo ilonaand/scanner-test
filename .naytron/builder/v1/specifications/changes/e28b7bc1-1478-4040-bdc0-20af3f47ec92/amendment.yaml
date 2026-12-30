@@ -1,0 +1,78 @@
+automatic: build
+linkedWorkingPaths: []
+baseline: 16f40d40c4fb37447d05e46d32b723f99ec27bc4
+firstRelease: true
+branch: refs/heads/master
+tip: 16f40d40c4fb37447d05e46d32b723f99ec27bc4
+workingTree: e3e7ae145ed61366c5870679105309c34662e09c
+sourceTree: e3e7ae145ed61366c5870679105309c34662e09c
+proposedTree: e3e7ae145ed61366c5870679105309c34662e09c
+comparison: 664f9a3aaa0e7fdd6c06b2468af94273e32d517e4063615115f2c3dc4334d077
+eligibleChanges: 0
+codeInputs: {}
+codePaths: []
+currentVersion: ""
+versionSources:
+  packageVersion: 0.1.0
+  installerVersion: 0.1.0
+bump: patch
+version: 1.0.0
+language: ru
+reason: Сборка
+summary: Сборка
+changelog: Сборка
+files: []
+attachments:
+  - path: doc/spec/specification.md
+    revision: 9883b91d52a37c1883579dfe4d8a6e4f83d8051a03d931524af45285acd67308
+    sourceId: 834ec1cf-32d3-49c9-8f13-208d7e9f6079
+    snapshotId: d0c214ef-1823-4a77-a861-983ef0c9b9a9
+  - path: doc/spec/Skaner-shtrikhkodov-dbs-3208-polnoe-rukovodstvo-en.pdf
+    revision: 6d47c27755bad01c7b825084e2edabb50ee9c55326cb3289a24c3a2b1945d125
+    sourceId: 7da3d12f-f0a8-44d3-8a27-0392c0e520ef
+    snapshotId: d0c214ef-1823-4a77-a861-983ef0c9b9a9
+decisions:
+  - text: |-
+      Убери из шапки экрана бейдж с названием модели сканера («DBS-3208»).
+      Название модели сканера не должно показываться пользователю нигде
+      на экране. Остальное без изменений.
+    input:
+      kind: message
+      conversationId: 7292eb0f-d30a-4a2d-b40b-ac71b5ecb1bf
+      messageId: f7085d4a-14d4-4858-814d-4ce3dc25a035
+      contentDigest: 620a39629831d4d70fda13b9f3e49fe080683cf1772437f67568bfd5410f6322
+      range: &a1
+        start: 0
+        end: 170
+      reference:
+        snapshotId: d0c214ef-1823-4a77-a861-983ef0c9b9a9
+        sourceId: fe3f7e0d-ae8e-4a50-acb6-6acc48d7a34f
+        range: *a1
+    disposition: included
+messages:
+  - path: conversation/7292eb0f-d30a-4a2d-b40b-ac71b5ecb1bf/feef2f5e-b9e0-4884-9917-9f0c1ddf1586
+    sourceId: 5f51abc4-c562-450b-9945-94b57d98b67e
+    revision: 8c70003c0a98b77fc0fb0af49a3626704df31e33253421184a870aa857817698
+    snapshotId: d0c214ef-1823-4a77-a861-983ef0c9b9a9
+  - path: conversation/7292eb0f-d30a-4a2d-b40b-ac71b5ecb1bf/678ed7c6-9f8c-4b9b-8297-611bb4055c1d
+    sourceId: 9c5d04a8-cd63-436b-ad66-8cde78a22256
+    revision: cf533056e01591e017205cbaba0e70c1444ac24a3cf169a57774bf99824a06d4
+    snapshotId: d0c214ef-1823-4a77-a861-983ef0c9b9a9
+  - path: conversation/7292eb0f-d30a-4a2d-b40b-ac71b5ecb1bf/f7085d4a-14d4-4858-814d-4ce3dc25a035
+    sourceId: fe3f7e0d-ae8e-4a50-acb6-6acc48d7a34f
+    revision: 620a39629831d4d70fda13b9f3e49fe080683cf1772437f67568bfd5410f6322
+    snapshotId: d0c214ef-1823-4a77-a861-983ef0c9b9a9
+inputs:
+  doc/diagrams/manifest.json: e09b9c70a3c3eed4a158472e38c63aa8c29e8c618fd8babf4c9fc03b3fcee529
+  doc/diagrams/scanner-connection.mmd: de82b809172aa2e9eb941ece3b21aa1ca52e27bd7af677fe142f1de8156b26a0
+  doc/diagrams/scanner-reading.mmd: 6cefa86df25b55f191915ad996b8078810646f835cdd6710d87c030288612709
+  doc/spec/Skaner-shtrikhkodov-dbs-3208-polnoe-rukovodstvo-en.pdf: 6d47c27755bad01c7b825084e2edabb50ee9c55326cb3289a24c3a2b1945d125
+  doc/spec/specification.md: 9883b91d52a37c1883579dfe4d8a6e4f83d8051a03d931524af45285acd67308
+  package.json: aafd05c85ae71b9c89357a40d5c76c91e1432f5301c024a18a22f7be727b7a9d
+  CHANGELOG.md: null
+  app.manifest.yaml: 2e0049fccf097744fbe845a79ed5a8edb754d98ed5bf22460c776a87a9e510b1
+state: approved
+applied: []
+reference:
+  id: e28b7bc1-1478-4040-bdc0-20af3f47ec92
+  revision: 70d054dc2ae3dde78d8bc669984d3cbf7569c72013120ba8b796914f7eb52a6a

@@ -112,7 +112,6 @@ export default function Scanner() {
     <main className="scanner">
       <header className="scanner-header">
         <span className="scanner-brand"><span className="barcode-mark" aria-hidden="true" />Тест сканера</span>
-        <span className="scanner-model">DBS-3208</span>
       </header>
 
       <h1>Сканер</h1>

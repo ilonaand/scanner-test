@@ -6,7 +6,7 @@
       "title": "Состояния подключения сканера",
       "kind": "state",
       "path": "doc/diagrams/scanner-connection.mmd",
-      "sourceIdentity": "f0829d7b78c761b76033b55b7bca74e93b7482e64b5f05d453a94ce47fa5baef",
+      "sourceIdentity": "3b2b9064cbe92a0b71b880e14a2266d6eb5600c397004a671b275f03e14a8057",
       "basis": "application",
       "links": [
         {
@@ -25,7 +25,7 @@
             "kind": "component",
             "label": "Экран «Сканер»",
             "path": "src/app/scanner.tsx",
-            "revision": "3ecbd354eb536a6ec8abab7a10b1f49dead5647b9d0f84f51d64c9e527a93a42",
+            "revision": "f486b4393fbeab74546348e702479da5c43961d9867cee3fd7f0b92c33dcdb30",
             "route": "/"
           }
         },
@@ -48,7 +48,7 @@
       "title": "Путь штрихкода до экрана",
       "kind": "sequence",
       "path": "doc/diagrams/scanner-reading.mmd",
-      "sourceIdentity": "f0829d7b78c761b76033b55b7bca74e93b7482e64b5f05d453a94ce47fa5baef",
+      "sourceIdentity": "3b2b9064cbe92a0b71b880e14a2266d6eb5600c397004a671b275f03e14a8057",
       "basis": "application",
       "links": [
         {
@@ -78,7 +78,7 @@
             "kind": "component",
             "label": "Экран «Сканер»",
             "path": "src/app/scanner.tsx",
-            "revision": "3ecbd354eb536a6ec8abab7a10b1f49dead5647b9d0f84f51d64c9e527a93a42",
+            "revision": "f486b4393fbeab74546348e702479da5c43961d9867cee3fd7f0b92c33dcdb30",
             "route": "/"
           }
         }

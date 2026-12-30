@@ -57,6 +57,16 @@ export async function verify({ origin, page, evidenceDirectory, desktop }: {
     if (!fit) throw new Error('Поле, состояние и кнопки должны быть видны без прокрутки.');
     pass();
 
+    step = 'В интерфейсе и метаданных экрана нет названия модели сканера';
+    const modelInPage = await page.evaluate(() => {
+      const description = document.querySelector('meta[name="description"]')?.getAttribute('content') ?? '';
+      return /DBS-3208/i.test([document.body.innerText, document.title, description].join('\n'));
+    });
+    if (modelInPage || await page.locator('.scanner-model').count() > 0) {
+      throw new Error('Обнаружено название модели или бейдж.');
+    }
+    pass();
+
     step = 'Приём 4600123456789 из нескольких частей и замена следующим кодом';
     await send('4600123');
     await exactCode('Отсканируйте штрихкод');
